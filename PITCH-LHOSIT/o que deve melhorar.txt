@@ -1,0 +1,4 @@
+o que deve melhorar: 
+implementar uma animação ao card 
+implementar as imagens necessárias 
+Estilizar com as animações de interação
